@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-25T11:01:20.465Z",
+  "generatedAt": "2026-12-02T15:58:22.415Z",
   "method": {
     "compression": "gzip at node:zlib's default level, 1 kB = 1000 bytes — the same conventions as Vite's build reporter, so every figure can be checked against a line of the build log",
     "totalKB": "gzipped JS + CSS the demo page downloads on first load",
@@ -12,49 +12,49 @@
   },
   "harness": {
     "files": [
-      "assets/snippets-uhI_OJ_C.js",
+      "assets/snippets-CQ9WZ4fl.js",
       "assets/markdown-B_sAtjw3.js",
       "assets/frontmatter-BYBBUU76.js",
-      "assets/mount-X5Os51sK.js",
-      "assets/theme-C0EZ96w6.js",
+      "assets/mount-BF-Wv3J1.js",
+      "assets/theme-6S5BWFhI.js",
       "assets/mount-CT9BcXwP.css",
-      "assets/theme-DCB23xYb.css"
+      "assets/theme-CN6QTIO6.css"
     ],
-    "rawKB": 113.2,
-    "gzipKB": 37.9
+    "rawKB": 115.2,
+    "gzipKB": 38.5
   },
   "demos": {
     "baseline": {
       "name": "Plain <table>",
       "react": false,
-      "jsKB": 35.7,
+      "jsKB": 36.3,
       "cssKB": 3.2,
       "otherKB": 0,
-      "totalKB": 38.9,
+      "totalKB": 39.6,
       "reactKB": 0,
-      "libKB": 38.9,
-      "harnessKB": 37.9,
+      "libKB": 39.6,
+      "harnessKB": 38.5,
       "wasmKB": 0,
       "lazyKB": 0,
       "raw": {
-        "jsKB": 104.4,
+        "jsKB": 106.5,
         "cssKB": 10.5,
         "wasmKB": 0,
-        "totalKB": 114.9
+        "totalKB": 116.9
       },
       "loc": 39,
       "files": {
         "js": [
-          "assets/baseline-gtqSqmwa.js",
-          "assets/snippets-uhI_OJ_C.js",
+          "assets/baseline-B0ijzPUQ.js",
+          "assets/snippets-CQ9WZ4fl.js",
           "assets/markdown-B_sAtjw3.js",
           "assets/frontmatter-BYBBUU76.js",
-          "assets/mount-X5Os51sK.js",
-          "assets/theme-C0EZ96w6.js"
+          "assets/mount-BF-Wv3J1.js",
+          "assets/theme-6S5BWFhI.js"
         ],
         "css": [
           "assets/mount-CT9BcXwP.css",
-          "assets/theme-DCB23xYb.css"
+          "assets/theme-CN6QTIO6.css"
         ],
         "wasm": [],
         "lazy": []
@@ -63,35 +63,35 @@
     "observable": {
       "name": "Observable Inputs",
       "react": false,
-      "jsKB": 42,
+      "jsKB": 42.7,
       "cssKB": 4.4,
       "otherKB": 0,
-      "totalKB": 46.4,
+      "totalKB": 47.1,
       "reactKB": 0,
-      "libKB": 46.4,
-      "harnessKB": 37.9,
+      "libKB": 47.1,
+      "harnessKB": 38.5,
       "wasmKB": 0,
       "lazyKB": 0,
       "raw": {
-        "jsKB": 120.5,
+        "jsKB": 122.5,
         "cssKB": 14.8,
         "wasmKB": 0,
-        "totalKB": 135.2
+        "totalKB": 137.2
       },
       "loc": 42,
       "files": {
         "js": [
-          "assets/observable-BBudLYKm.js",
-          "assets/snippets-uhI_OJ_C.js",
+          "assets/observable-Bx7uvu4Y.js",
+          "assets/snippets-CQ9WZ4fl.js",
           "assets/markdown-B_sAtjw3.js",
           "assets/frontmatter-BYBBUU76.js",
-          "assets/mount-X5Os51sK.js",
-          "assets/theme-C0EZ96w6.js"
+          "assets/mount-BF-Wv3J1.js",
+          "assets/theme-6S5BWFhI.js"
         ],
         "css": [
           "assets/observable-Bt43muOj.css",
           "assets/mount-CT9BcXwP.css",
-          "assets/theme-DCB23xYb.css"
+          "assets/theme-CN6QTIO6.css"
         ],
         "wasm": [],
         "lazy": []
@@ -100,35 +100,35 @@
     "tabulator": {
       "name": "Tabulator",
       "react": false,
-      "jsKB": 142.7,
+      "jsKB": 143.5,
       "cssKB": 7.2,
       "otherKB": 0,
-      "totalKB": 150,
+      "totalKB": 150.7,
       "reactKB": 0,
-      "libKB": 150,
-      "harnessKB": 37.9,
+      "libKB": 150.7,
+      "harnessKB": 38.5,
       "wasmKB": 0,
       "lazyKB": 0,
       "raw": {
-        "jsKB": 564.6,
+        "jsKB": 566.6,
         "cssKB": 39.7,
         "wasmKB": 0,
-        "totalKB": 604.3
+        "totalKB": 606.3
       },
       "loc": 70,
       "files": {
         "js": [
-          "assets/tabulator-DL9S0VpO.js",
-          "assets/snippets-uhI_OJ_C.js",
+          "assets/tabulator-B5F_MNh-.js",
+          "assets/snippets-CQ9WZ4fl.js",
           "assets/markdown-B_sAtjw3.js",
           "assets/frontmatter-BYBBUU76.js",
-          "assets/mount-X5Os51sK.js",
-          "assets/theme-C0EZ96w6.js"
+          "assets/mount-BF-Wv3J1.js",
+          "assets/theme-6S5BWFhI.js"
         ],
         "css": [
           "assets/tabulator-doaAObDj.css",
           "assets/mount-CT9BcXwP.css",
-          "assets/theme-DCB23xYb.css"
+          "assets/theme-CN6QTIO6.css"
         ],
         "wasm": [],
         "lazy": []
@@ -137,35 +137,35 @@
     "aggrid": {
       "name": "AG Grid Community",
       "react": false,
-      "jsKB": 367.4,
+      "jsKB": 367.6,
       "cssKB": 3.2,
       "otherKB": 0,
-      "totalKB": 370.6,
+      "totalKB": 370.8,
       "reactKB": 0,
-      "libKB": 370.6,
-      "harnessKB": 37.9,
+      "libKB": 370.8,
+      "harnessKB": 38.5,
       "wasmKB": 0,
       "lazyKB": 0,
       "raw": {
-        "jsKB": 1291.2,
+        "jsKB": 1293.2,
         "cssKB": 10.5,
         "wasmKB": 0,
-        "totalKB": 1301.7
+        "totalKB": 1303.7
       },
       "loc": 40,
       "files": {
         "js": [
-          "assets/aggrid-CpG2Yg9-.js",
-          "assets/snippets-uhI_OJ_C.js",
+          "assets/aggrid-BAOOfIO2.js",
+          "assets/snippets-CQ9WZ4fl.js",
           "assets/markdown-B_sAtjw3.js",
           "assets/frontmatter-BYBBUU76.js",
-          "assets/mount-X5Os51sK.js",
-          "assets/theme-C0EZ96w6.js",
+          "assets/mount-BF-Wv3J1.js",
+          "assets/theme-6S5BWFhI.js",
           "assets/main.esm-1YNISaeE.js"
         ],
         "css": [
           "assets/mount-CT9BcXwP.css",
-          "assets/theme-DCB23xYb.css"
+          "assets/theme-CN6QTIO6.css"
         ],
         "wasm": [],
         "lazy": []
@@ -174,37 +174,37 @@
     "tanstack": {
       "name": "TanStack Table",
       "react": true,
-      "jsKB": 127.6,
+      "jsKB": 128.3,
       "cssKB": 3.2,
       "otherKB": 0,
-      "totalKB": 130.8,
-      "reactKB": 69,
-      "libKB": 61.8,
-      "harnessKB": 37.9,
+      "totalKB": 131.6,
+      "reactKB": 69.1,
+      "libKB": 62.5,
+      "harnessKB": 38.5,
       "wasmKB": 0,
       "lazyKB": 0,
       "raw": {
-        "jsKB": 399.8,
+        "jsKB": 401.8,
         "cssKB": 10.5,
         "wasmKB": 0,
-        "totalKB": 410.3
+        "totalKB": 412.3
       },
       "loc": 150,
       "files": {
         "js": [
-          "assets/tanstack-C2yjaqPQ.js",
-          "assets/snippets-uhI_OJ_C.js",
+          "assets/tanstack-DAxF8U7H.js",
+          "assets/snippets-CQ9WZ4fl.js",
           "assets/markdown-B_sAtjw3.js",
           "assets/frontmatter-BYBBUU76.js",
           "assets/Table-DjUsvJoR.js",
           "assets/react-XG3B2r_u.js",
           "assets/react-host-CTZUpMtF.js",
-          "assets/mount-X5Os51sK.js",
-          "assets/theme-C0EZ96w6.js"
+          "assets/mount-BF-Wv3J1.js",
+          "assets/theme-6S5BWFhI.js"
         ],
         "css": [
           "assets/mount-CT9BcXwP.css",
-          "assets/theme-DCB23xYb.css"
+          "assets/theme-CN6QTIO6.css"
         ],
         "wasm": [],
         "lazy": []
@@ -213,78 +213,78 @@
     "glide": {
       "name": "Glide Data Grid",
       "react": true,
-      "jsKB": 206.7,
+      "jsKB": 208.1,
       "cssKB": 5.5,
       "otherKB": 0,
-      "totalKB": 212.2,
-      "reactKB": 69,
-      "libKB": 143.2,
-      "harnessKB": 37.9,
+      "totalKB": 213.5,
+      "reactKB": 69.1,
+      "libKB": 144.5,
+      "harnessKB": 38.5,
       "wasmKB": 0,
-      "lazyKB": 8.2,
+      "lazyKB": 8.3,
       "raw": {
-        "jsKB": 628.1,
+        "jsKB": 630.1,
         "cssKB": 23.2,
         "wasmKB": 0,
-        "totalKB": 651.3
+        "totalKB": 653.3
       },
       "loc": 128,
       "files": {
         "js": [
-          "assets/glide-xkKQd65L.js",
-          "assets/snippets-uhI_OJ_C.js",
+          "assets/glide-CUHazQxz.js",
+          "assets/snippets-CQ9WZ4fl.js",
           "assets/markdown-B_sAtjw3.js",
           "assets/frontmatter-BYBBUU76.js",
           "assets/preload-helper-BXl3LOEh.js",
           "assets/react-host-CTZUpMtF.js",
           "assets/react-XG3B2r_u.js",
-          "assets/mount-X5Os51sK.js",
-          "assets/theme-C0EZ96w6.js"
+          "assets/mount-BF-Wv3J1.js",
+          "assets/theme-6S5BWFhI.js"
         ],
         "css": [
           "assets/glide-Bhzk72UY.css",
           "assets/mount-CT9BcXwP.css",
-          "assets/theme-DCB23xYb.css"
+          "assets/theme-CN6QTIO6.css"
         ],
         "wasm": [],
         "lazy": [
-          "assets/number-overlay-editor-DKQ0TnkN.js",
-          "assets/data-grid-overlay-editor-C8xqc6LL.js"
+          "assets/number-overlay-editor-DleJf7yW.js",
+          "assets/data-grid-overlay-editor-DS1prk1x.js"
         ]
       }
     },
     "perspective": {
       "name": "Perspective",
       "react": false,
-      "jsKB": 115.3,
-      "cssKB": 29.6,
+      "jsKB": 115.9,
+      "cssKB": 29.5,
       "otherKB": 0,
-      "totalKB": 144.8,
+      "totalKB": 145.4,
       "reactKB": 0,
-      "libKB": 144.8,
-      "harnessKB": 37.9,
-      "wasmKB": 4348.9,
+      "libKB": 145.4,
+      "harnessKB": 38.5,
+      "wasmKB": 4355.4,
       "lazyKB": 0,
       "raw": {
-        "jsKB": 405.1,
+        "jsKB": 407.1,
         "cssKB": 174.8,
         "wasmKB": 4388.9,
-        "totalKB": 579.9
+        "totalKB": 582
       },
       "loc": 63,
       "files": {
         "js": [
-          "assets/perspective-nEcvsqui.js",
-          "assets/snippets-uhI_OJ_C.js",
+          "assets/perspective-BsoKlLbM.js",
+          "assets/snippets-CQ9WZ4fl.js",
           "assets/markdown-B_sAtjw3.js",
-          "assets/mount-X5Os51sK.js",
-          "assets/theme-C0EZ96w6.js",
+          "assets/mount-BF-Wv3J1.js",
+          "assets/theme-6S5BWFhI.js",
           "assets/frontmatter-BYBBUU76.js"
         ],
         "css": [
           "assets/perspective-BysslngG.css",
           "assets/mount-CT9BcXwP.css",
-          "assets/theme-DCB23xYb.css"
+          "assets/theme-CN6QTIO6.css"
         ],
         "wasm": [
           "assets/perspective-server-CCyhYRhp.wasm",
@@ -296,35 +296,35 @@
     "datatables": {
       "name": "DataTables",
       "react": false,
-      "jsKB": 83.2,
+      "jsKB": 83.9,
       "cssKB": 7.4,
       "otherKB": 0,
-      "totalKB": 90.6,
+      "totalKB": 91.3,
       "reactKB": 0,
-      "libKB": 90.6,
-      "harnessKB": 37.9,
+      "libKB": 91.3,
+      "harnessKB": 38.5,
       "wasmKB": 0,
       "lazyKB": 0,
       "raw": {
-        "jsKB": 245.4,
+        "jsKB": 247.4,
         "cssKB": 41.7,
         "wasmKB": 0,
-        "totalKB": 287.1
+        "totalKB": 289.1
       },
       "loc": 76,
       "files": {
         "js": [
-          "assets/datatables-DopKJA4q.js",
-          "assets/snippets-uhI_OJ_C.js",
+          "assets/datatables-DhGipnMB.js",
+          "assets/snippets-CQ9WZ4fl.js",
           "assets/markdown-B_sAtjw3.js",
           "assets/frontmatter-BYBBUU76.js",
-          "assets/mount-X5Os51sK.js",
-          "assets/theme-C0EZ96w6.js"
+          "assets/mount-BF-Wv3J1.js",
+          "assets/theme-6S5BWFhI.js"
         ],
         "css": [
           "assets/datatables-D7EaAyyA.css",
           "assets/mount-CT9BcXwP.css",
-          "assets/theme-DCB23xYb.css"
+          "assets/theme-CN6QTIO6.css"
         ],
         "wasm": [],
         "lazy": []
@@ -333,53 +333,92 @@
     "revogrid": {
       "name": "RevoGrid",
       "react": false,
-      "jsKB": 64.6,
+      "jsKB": 65.3,
       "cssKB": 3.2,
       "otherKB": 0,
-      "totalKB": 67.8,
+      "totalKB": 68.5,
       "reactKB": 0,
-      "libKB": 67.8,
-      "harnessKB": 37.9,
+      "libKB": 68.5,
+      "harnessKB": 38.5,
       "wasmKB": 0,
-      "lazyKB": 88.2,
+      "lazyKB": 88.4,
       "raw": {
-        "jsKB": 185.8,
+        "jsKB": 187.8,
         "cssKB": 10.5,
         "wasmKB": 0,
-        "totalKB": 196.3
+        "totalKB": 198.3
       },
       "loc": 52,
       "files": {
         "js": [
-          "assets/revogrid-k3HA-Xs0.js",
-          "assets/snippets-uhI_OJ_C.js",
+          "assets/revogrid-BuAYrG-9.js",
+          "assets/snippets-CQ9WZ4fl.js",
           "assets/markdown-B_sAtjw3.js",
           "assets/frontmatter-BYBBUU76.js",
-          "assets/mount-X5Os51sK.js",
-          "assets/theme-C0EZ96w6.js",
+          "assets/mount-BF-Wv3J1.js",
+          "assets/theme-6S5BWFhI.js",
           "assets/preload-helper-BXl3LOEh.js"
         ],
         "css": [
           "assets/mount-CT9BcXwP.css",
-          "assets/theme-DCB23xYb.css"
+          "assets/theme-CN6QTIO6.css"
         ],
         "wasm": [],
         "lazy": [
-          "assets/revogr-data_4.entry-2s50XfBl.js",
+          "assets/revogr-data_4.entry-DZboJhfD.js",
           "assets/debounce-PCRWZliA-CMxTb8Pi.js",
-          "assets/throttle-DDvljWu0-yS8xS6-e.js",
-          "assets/viewport.helpers-CoCAvmZs-BUpZTFt2.js",
-          "assets/dimension.helpers-DLH6njyw-CV2Urgfy.js",
-          "assets/header-cell-renderer-XoW6IWU0-CvEdGVFS.js",
-          "assets/filter.button-BwxfX4Ix-BXrtOhwT.js",
-          "assets/revogr-clipboard_3.entry-Dy-RC8tp.js",
-          "assets/index-BvBMdMR3-D28rgot2.js",
-          "assets/edit.utils-Cm899OWt-B2qZ2HrG.js",
-          "assets/revogr-attribution_7.entry-CKcTjxfx.js",
-          "assets/events-BvSmBueA-Bao6t6GW.js",
-          "assets/revogr-filter-panel.entry-Dax2Y9cn.js",
-          "assets/revo-grid.entry-DuCoi-0f.js"
+          "assets/throttle-DDvljWu0-BntUDtKk.js",
+          "assets/viewport.helpers-CoCAvmZs-BdqqjRgf.js",
+          "assets/dimension.helpers-DLH6njyw-DdOA0x4t.js",
+          "assets/header-cell-renderer-XoW6IWU0-DZaFMwsu.js",
+          "assets/filter.button-BwxfX4Ix-DqYPUaWF.js",
+          "assets/revogr-clipboard_3.entry-e_2nClh-.js",
+          "assets/index-BvBMdMR3-BaNQjapi.js",
+          "assets/edit.utils-Cm899OWt-JyLfUIji.js",
+          "assets/revogr-attribution_7.entry-BPeYaL9m.js",
+          "assets/events-BvSmBueA-D1Fx6WbF.js",
+          "assets/revogr-filter-panel.entry-C9i1jm4p.js",
+          "assets/revo-grid.entry-CQU-Pp28.js"
         ]
+      }
+    },
+    "infinite": {
+      "name": "Infinite Table",
+      "react": true,
+      "jsKB": 255.1,
+      "cssKB": 9.9,
+      "otherKB": 0,
+      "totalKB": 265,
+      "reactKB": 69.1,
+      "libKB": 196,
+      "harnessKB": 38.5,
+      "wasmKB": 0,
+      "lazyKB": 0,
+      "raw": {
+        "jsKB": 839.6,
+        "cssKB": 80.2,
+        "wasmKB": 0,
+        "totalKB": 919.7
+      },
+      "loc": 78,
+      "files": {
+        "js": [
+          "assets/infinite-CKdY4Yte.js",
+          "assets/snippets-CQ9WZ4fl.js",
+          "assets/markdown-B_sAtjw3.js",
+          "assets/frontmatter-BYBBUU76.js",
+          "assets/react-host-CTZUpMtF.js",
+          "assets/react-XG3B2r_u.js",
+          "assets/mount-BF-Wv3J1.js",
+          "assets/theme-6S5BWFhI.js"
+        ],
+        "css": [
+          "assets/infinite-BUPeQ43T.css",
+          "assets/mount-CT9BcXwP.css",
+          "assets/theme-CN6QTIO6.css"
+        ],
+        "wasm": [],
+        "lazy": []
       }
     }
   }

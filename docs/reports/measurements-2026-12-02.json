@@ -1,0 +1,707 @@
+{
+  "meta": {
+    "date": "2026-12-02",
+    "script": "scripts/measure-all.mjs",
+    "runsPerFigure": 5,
+    "loadLimit": 4,
+    "viewport": "1400x1000",
+    "browser": "Chromium 151.0.7922.34 (headless, Playwright 1.62.1)",
+    "build": "npm run build, served by vite preview",
+    "machine": "Apple M1 Pro, 32 GB, macOS 15.1.1 (24.1.0)",
+    "node": "v24.22.2",
+    "startedAt": "2026-12-02T15:56:29.285Z",
+    "finishedAt": "2026-12-02T15:57:46.154Z"
+  },
+  "libs": {
+    "infinite": {
+      "load": {
+        "firstSeen": 2.9,
+        "atStart": 2.9,
+        "waitedMin": 0,
+        "perRun": [
+          2.83,
+          2.92,
+          2.77,
+          3.32,
+          3.14
+        ],
+        "max": 3.32,
+        "busy": false
+      },
+      "failed": 0,
+      "largeRows": "500,000 rows",
+      "render": {
+        "small": {
+          "median": 89,
+          "min": 88,
+          "max": 100,
+          "runs": [
+            94,
+            89,
+            100,
+            89,
+            88
+          ]
+        },
+        "wide": {
+          "median": 71,
+          "min": 70,
+          "max": 76,
+          "runs": [
+            71,
+            70,
+            76,
+            71,
+            72
+          ]
+        },
+        "medium": {
+          "median": 66,
+          "min": 65,
+          "max": 70,
+          "runs": [
+            65,
+            66,
+            65,
+            70,
+            67
+          ]
+        },
+        "large": {
+          "median": 185,
+          "min": 180,
+          "max": 254,
+          "runs": [
+            185,
+            185,
+            180,
+            189,
+            254
+          ]
+        }
+      },
+      "setup": null,
+      "sort": {
+        "median": 350.7,
+        "min": 332.4,
+        "max": 363.2,
+        "runs": [
+          360.6,
+          347.9,
+          350.7,
+          363.2,
+          332.4
+        ]
+      },
+      "fps": {
+        "wide": {
+          "median": 116,
+          "min": 115,
+          "max": 117,
+          "runs": [
+            117,
+            115,
+            116,
+            116,
+            116
+          ]
+        },
+        "large": {
+          "median": 119,
+          "min": 119,
+          "max": 119,
+          "runs": [
+            119,
+            119,
+            119,
+            119,
+            119
+          ]
+        }
+      },
+      "dropped": {
+        "wide": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "runs": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "large": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "runs": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "raw": [
+        {
+          "render": {
+            "small": 94,
+            "wide": 71,
+            "medium": 65,
+            "large": 185
+          },
+          "fps": {
+            "wide": 117,
+            "large": 119
+          },
+          "dropped": {
+            "wide": 0,
+            "large": 0
+          },
+          "largeRows": "500,000 rows",
+          "sort": 360.6,
+          "errs": []
+        },
+        {
+          "render": {
+            "small": 89,
+            "wide": 70,
+            "medium": 66,
+            "large": 185
+          },
+          "fps": {
+            "wide": 115,
+            "large": 119
+          },
+          "dropped": {
+            "wide": 0,
+            "large": 0
+          },
+          "largeRows": "500,000 rows",
+          "sort": 347.9,
+          "errs": []
+        },
+        {
+          "render": {
+            "small": 100,
+            "wide": 76,
+            "medium": 65,
+            "large": 180
+          },
+          "fps": {
+            "wide": 116,
+            "large": 119
+          },
+          "dropped": {
+            "wide": 0,
+            "large": 0
+          },
+          "largeRows": "500,000 rows",
+          "sort": 350.7,
+          "errs": []
+        },
+        {
+          "render": {
+            "small": 89,
+            "wide": 71,
+            "medium": 70,
+            "large": 189
+          },
+          "fps": {
+            "wide": 116,
+            "large": 119
+          },
+          "dropped": {
+            "wide": 0,
+            "large": 0
+          },
+          "largeRows": "500,000 rows",
+          "sort": 363.2,
+          "errs": []
+        },
+        {
+          "render": {
+            "small": 88,
+            "wide": 72,
+            "medium": 67,
+            "large": 254
+          },
+          "fps": {
+            "wide": 116,
+            "large": 119
+          },
+          "dropped": {
+            "wide": 0,
+            "large": 0
+          },
+          "largeRows": "500,000 rows",
+          "sort": 332.4,
+          "errs": []
+        }
+      ]
+    },
+    "aggrid": {
+      "load": {
+        "firstSeen": 3.14,
+        "atStart": 3.14,
+        "waitedMin": 0,
+        "perRun": [
+          2.97,
+          3.37,
+          3.34,
+          3.23,
+          3.13
+        ],
+        "max": 3.37,
+        "busy": false
+      },
+      "failed": 0,
+      "largeRows": "500,000 rows",
+      "render": {
+        "small": {
+          "median": 41.1,
+          "min": 41,
+          "max": 47.2,
+          "runs": [
+            47.2,
+            41.1,
+            41,
+            41,
+            43.8
+          ]
+        },
+        "wide": {
+          "median": 14.4,
+          "min": 14,
+          "max": 14.9,
+          "runs": [
+            14.5,
+            14.9,
+            14.3,
+            14,
+            14.4
+          ]
+        },
+        "medium": {
+          "median": 53,
+          "min": 50,
+          "max": 54,
+          "runs": [
+            53,
+            53,
+            54,
+            53,
+            50
+          ]
+        },
+        "large": {
+          "median": 397,
+          "min": 382,
+          "max": 401,
+          "runs": [
+            386,
+            401,
+            382,
+            399,
+            397
+          ]
+        }
+      },
+      "setup": null,
+      "sort": {
+        "median": 553.2,
+        "min": 545.2,
+        "max": 600.9,
+        "runs": [
+          600.9,
+          551,
+          594.6,
+          553.2,
+          545.2
+        ]
+      },
+      "fps": {
+        "wide": {
+          "median": 117,
+          "min": 116,
+          "max": 117,
+          "runs": [
+            116,
+            117,
+            116,
+            117,
+            117
+          ]
+        },
+        "large": {
+          "median": 118,
+          "min": 118,
+          "max": 119,
+          "runs": [
+            119,
+            118,
+            119,
+            118,
+            118
+          ]
+        }
+      },
+      "dropped": {
+        "wide": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "runs": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "large": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "runs": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "raw": [
+        {
+          "render": {
+            "small": 47.2,
+            "wide": 14.5,
+            "medium": 53,
+            "large": 386
+          },
+          "fps": {
+            "wide": 116,
+            "large": 119
+          },
+          "dropped": {
+            "wide": 0,
+            "large": 0
+          },
+          "largeRows": "500,000 rows",
+          "sort": 600.9,
+          "errs": []
+        },
+        {
+          "render": {
+            "small": 41.1,
+            "wide": 14.9,
+            "medium": 53,
+            "large": 401
+          },
+          "fps": {
+            "wide": 117,
+            "large": 118
+          },
+          "dropped": {
+            "wide": 0,
+            "large": 0
+          },
+          "largeRows": "500,000 rows",
+          "sort": 551,
+          "errs": []
+        },
+        {
+          "render": {
+            "small": 41,
+            "wide": 14.3,
+            "medium": 54,
+            "large": 382
+          },
+          "fps": {
+            "wide": 116,
+            "large": 119
+          },
+          "dropped": {
+            "wide": 0,
+            "large": 0
+          },
+          "largeRows": "500,000 rows",
+          "sort": 594.6,
+          "errs": []
+        },
+        {
+          "render": {
+            "small": 41,
+            "wide": 14,
+            "medium": 53,
+            "large": 399
+          },
+          "fps": {
+            "wide": 117,
+            "large": 118
+          },
+          "dropped": {
+            "wide": 0,
+            "large": 0
+          },
+          "largeRows": "500,000 rows",
+          "sort": 553.2,
+          "errs": []
+        },
+        {
+          "render": {
+            "small": 43.8,
+            "wide": 14.4,
+            "medium": 50,
+            "large": 397
+          },
+          "fps": {
+            "wide": 117,
+            "large": 118
+          },
+          "dropped": {
+            "wide": 0,
+            "large": 0
+          },
+          "largeRows": "500,000 rows",
+          "sort": 545.2,
+          "errs": []
+        }
+      ]
+    },
+    "tanstack": {
+      "load": {
+        "firstSeen": 3.13,
+        "atStart": 3.13,
+        "waitedMin": 0,
+        "perRun": [
+          3.12,
+          3.03,
+          2.95,
+          3.03,
+          3.27
+        ],
+        "max": 3.27,
+        "busy": false
+      },
+      "failed": 0,
+      "largeRows": "500,000 rows",
+      "render": {
+        "small": {
+          "median": 13.6,
+          "min": 13.4,
+          "max": 16.1,
+          "runs": [
+            16.1,
+            13.5,
+            13.4,
+            13.6,
+            13.7
+          ]
+        },
+        "wide": {
+          "median": 6.4,
+          "min": 6.4,
+          "max": 6.7,
+          "runs": [
+            6.6,
+            6.4,
+            6.7,
+            6.4,
+            6.4
+          ]
+        },
+        "medium": {
+          "median": 16.9,
+          "min": 16.8,
+          "max": 17.1,
+          "runs": [
+            16.9,
+            17.1,
+            16.8,
+            17.1,
+            16.9
+          ]
+        },
+        "large": {
+          "median": 180,
+          "min": 176,
+          "max": 193,
+          "runs": [
+            186,
+            180,
+            176,
+            193,
+            179
+          ]
+        }
+      },
+      "setup": null,
+      "sort": {
+        "median": 618,
+        "min": 584.4,
+        "max": 624.1,
+        "runs": [
+          624.1,
+          601.2,
+          584.4,
+          618,
+          618.4
+        ]
+      },
+      "fps": {
+        "wide": {
+          "median": 116,
+          "min": 115,
+          "max": 116,
+          "runs": [
+            116,
+            115,
+            116,
+            116,
+            116
+          ]
+        },
+        "large": {
+          "median": 119,
+          "min": 119,
+          "max": 119,
+          "runs": [
+            119,
+            119,
+            119,
+            119,
+            119
+          ]
+        }
+      },
+      "dropped": {
+        "wide": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "runs": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "large": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "runs": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "raw": [
+        {
+          "render": {
+            "small": 16.1,
+            "wide": 6.6,
+            "medium": 16.9,
+            "large": 186
+          },
+          "fps": {
+            "wide": 116,
+            "large": 119
+          },
+          "dropped": {
+            "wide": 0,
+            "large": 0
+          },
+          "largeRows": "500,000 rows",
+          "sort": 624.1,
+          "errs": []
+        },
+        {
+          "render": {
+            "small": 13.5,
+            "wide": 6.4,
+            "medium": 17.1,
+            "large": 180
+          },
+          "fps": {
+            "wide": 115,
+            "large": 119
+          },
+          "dropped": {
+            "wide": 0,
+            "large": 0
+          },
+          "largeRows": "500,000 rows",
+          "sort": 601.2,
+          "errs": []
+        },
+        {
+          "render": {
+            "small": 13.4,
+            "wide": 6.7,
+            "medium": 16.8,
+            "large": 176
+          },
+          "fps": {
+            "wide": 116,
+            "large": 119
+          },
+          "dropped": {
+            "wide": 0,
+            "large": 0
+          },
+          "largeRows": "500,000 rows",
+          "sort": 584.4,
+          "errs": []
+        },
+        {
+          "render": {
+            "small": 13.6,
+            "wide": 6.4,
+            "medium": 17.1,
+            "large": 193
+          },
+          "fps": {
+            "wide": 116,
+            "large": 119
+          },
+          "dropped": {
+            "wide": 0,
+            "large": 0
+          },
+          "largeRows": "500,000 rows",
+          "sort": 618,
+          "errs": []
+        },
+        {
+          "render": {
+            "small": 13.7,
+            "wide": 6.4,
+            "medium": 16.9,
+            "large": 179
+          },
+          "fps": {
+            "wide": 116,
+            "large": 119
+          },
+          "dropped": {
+            "wide": 0,
+            "large": 0
+          },
+          "largeRows": "500,000 rows",
+          "sort": 618.4,
+          "errs": []
+        }
+      ]
+    }
+  }
+}

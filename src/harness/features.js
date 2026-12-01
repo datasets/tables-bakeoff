@@ -17,7 +17,7 @@
  *   no      not available */
 
 export const FEATURES_CHECKED =
-  "21 Nov 2026, against the docs and types for Observable Inputs 1.0.0, Tabulator 6.7.1, AG Grid 36.3.0, TanStack Table 9.3.1, Glide Data Grid 6.0.3, Perspective 5.9.4, DataTables 3.1.5 and RevoGrid 4.31.8";
+  "21 Nov 2026, against the docs and types for Observable Inputs 1.0.0, Tabulator 6.7.1, AG Grid 36.3.0, TanStack Table 9.3.1, Glide Data Grid 6.0.3, Perspective 5.9.4, DataTables 3.1.5 and RevoGrid 4.31.8; Infinite Table 11.1.0 on 2 Dec 2026";
 
 /** How each value reads in the table. */
 export const SUPPORT_LABELS = {
@@ -195,5 +195,20 @@ export const SUPPORT = {
     rowVirt: { v: "yes" },
     colVirt: { v: "yes" },
     keyboard: { v: "yes", note: "Tab does not reach headers" },
+  },
+  infinite: {
+    sort: { v: "yes" },
+    filter: { v: "config", note: "defaultFilterValue on the DataSource shows a filter row" },
+    search: { v: "config", note: "no box; filterFunction on the DataSource with your input" },
+    edit: { v: "yes", note: "defaultEditable: true on the column" },
+    copy: { v: "no", note: "cells are user-select: none; no clipboard copy" },
+    paste: { v: "no" },
+    group: { v: "config", note: "groupBy on the DataSource, with aggregations; pivot too" },
+    pin: { v: "config", note: "defaultPinned: \"start\" on the column" },
+    resize: { v: "yes", note: "drag to resize and to reorder" },
+    export: { v: "diy" },
+    rowVirt: { v: "yes" },
+    colVirt: { v: "yes" },
+    keyboard: { v: "yes", note: "headers sort with Enter" },
   },
 };

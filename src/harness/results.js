@@ -283,6 +283,34 @@ export const ENTRIES = [
     scores: { look: 3, api: 4, firstTry: 3, docs: 3, escape: 3 },
     line: "The fastest DOM grid at 500,000 rows, in any framework. Its render event fires before any cell exists, its columns do not auto-size by default, and its community is a quarter of AG Grid's.",
   },
+  {
+    key: "infinite",
+    name: "Infinite Table",
+    version: "11.1.0",
+    license: "Commercial, free with a footer link",
+    released: "2026-12-02",
+    paywalled: "nothing. Every feature is in the free package, which shows a \"Powered by Infinite Table\" footer",
+    framework: "React (also packages for Vue and Angular)",
+    stars: 91,
+    glance: "Grouping and pivot free; free use shows a footer.",
+    // Not the M4 of MEASURED: Apple M1 Pro, 2 Dec 2026, Infinite Table 11.1.0,
+    // median of 5 loads from scripts/measure-all.mjs under the quiet-machine
+    // rule (load average 2.8 to 3.4), with AG Grid and TanStack in the same run
+    // for scale (docs/reports/measurements-2026-12-02.md). Re-run on the M4
+    // before trusting these next to the other entries.
+    render50k: { text: "66 ms", sub: "same run: AG Grid 53 ms, TanStack 16.9 ms", verify: true },
+    render500k: { text: "185 ms", sub: "same run: AG Grid 397 ms, TanStack 180 ms", verify: true },
+    sort500k: { text: "351 ms", sub: "same run: AG Grid 553 ms, TanStack 618 ms", verify: true },
+    edit: {
+      dblclick: { status: "yes", text: "defaultEditable: true on the column. The DataSource keeps the edited row as its own copy; read it back in onEditPersistSuccess" },
+      paste: { status: "no", text: "no clipboard paste; Ctrl/Cmd-V on a cell does nothing" },
+    },
+    fps: { text: "119 fps", sub: "same run: AG Grid 118 fps, TanStack 119 fps", verify: true },
+    textSelect: { text: "no", sub: "cells are user-select: none" },
+    kbSort: { text: "yes" },
+    scores: { look: 4, api: 4, firstTry: 2, docs: 4, escape: 4 },
+    line: "Sort, filters, grouping and pivot are all in the free package; free use shows a footer link. A top-level style prop was silently ignored and the grid collapsed to one row until the height went through domProps.",
+  },
 ];
 
 /** The top of each library page (src/harness/mount.js) renders from this.
@@ -404,6 +432,19 @@ export const VERDICTS = {
       "You want a large community. Its is about a quarter of AG Grid's.",
     ],
     watch: "Its render event fires before any cell exists, and columns do not auto-size by default.",
+  },
+  infinite: {
+    role: "Also consider, for a big grid in React",
+    line: "A React grid with row and column virtualization, filters, grouping and pivot, all in the free package. Free use shows a \"Powered by Infinite Table\" footer.",
+    use: [
+      "React, and you want grouping, aggregation or pivot without a paid tier.",
+      "One package that also ships Vue and Angular versions.",
+    ],
+    skip: [
+      "You cannot show its footer link. Removing it takes a paid license.",
+      "Browser text selection, copy or paste must work. Cells are user-select: none and there is no clipboard paste.",
+    ],
+    watch: "Size goes through domProps, not style: a top-level style={{ height: \"100%\" }} is ignored and the grid collapses to about one row.",
   },
 };
 
