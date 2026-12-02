@@ -4,7 +4,7 @@
 // prices in the data after each step, so a value that only changed on screen
 // does not count.
 //
-// Run: npx vite --port 5191 & node scripts/edit-test.mjs http://localhost:5191 tabulator,aggrid,revogrid,glide [shotsDir]
+// Run: npx vite --port 5191 & node scripts/edit-test.mjs http://localhost:5191 tabulator,aggrid,revogrid,glide,infinite [shotsDir]
 import { chromium } from "@playwright/test";
 const [base, keys, shots] = process.argv.slice(2);
 const b = await chromium.launch();
@@ -12,6 +12,7 @@ const CELL = {
   tabulator: (c) => c.locator(".tabulator-row").first().locator('.tabulator-cell[tabulator-field="price"]'),
   aggrid: (c) => c.locator('.ag-row-first [col-id="price"][role="gridcell"]'),
   revogrid: (c) => c.locator('revogr-data .rgCell[data-rgrow="0"][data-rgcol="2"]'),
+  infinite: (c) => c.locator('.InfiniteColumnCell[data-row-index="0"][data-column-id="price"]'),
 };
 for (const key of keys.split(",")) {
   const ctx = await b.newContext({ viewport: { width: 1400, height: 1000 }, permissions: ["clipboard-read", "clipboard-write"] });

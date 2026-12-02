@@ -13,6 +13,7 @@ export const DEMOS = [
   { key: "perspective",name: "Perspective",        react: false },
   { key: "datatables", name: "DataTables",         react: false },
   { key: "revogrid",   name: "RevoGrid",           react: false },
+  { key: "infinite",   name: "Infinite Table",     react: true  },
 ];
 
 /* The demos are built one task at a time, so the pages that do not exist yet

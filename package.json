@@ -29,6 +29,7 @@
   "dependencies": {
     "@duckdb/duckdb-wasm": "^1.33.1-dev57.0",
     "@glideapps/glide-data-grid": "6.0.3",
+    "@infinite-table/infinite-react": "^11.1.0",
     "@observablehq/inputs": "1.0.0",
     "@perspective-dev/client": "^5.9.4",
     "@perspective-dev/server": "5.9.4",

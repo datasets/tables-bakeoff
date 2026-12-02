@@ -16,8 +16,9 @@ export const ALL_DEMO_KEYS = [
   "perspective",
   "datatables",
   "revogrid",
+  "infinite",
 ];
-const BUILT = ["baseline", "observable", "tabulator", "aggrid", "tanstack", "glide", "perspective", "datatables", "revogrid"]; // extend as each demo lands
+const BUILT = ["baseline", "observable", "tabulator", "aggrid", "tanstack", "glide", "perspective", "datatables", "revogrid", "infinite"]; // extend as each demo lands
 
 /* A token that appears only in the demo's real render implementation, never in
  * the one-line delegating stub that tables[key] usually is. Asserting on it is
@@ -33,11 +34,12 @@ const SOURCE_TOKEN = {
   perspective: "regular-table", // the scroller two shadow roots down that build() marks
   datatables: "initComplete", // the callback build() resolves on, after Scroller's redraw
   revogrid: "revogr-data .rgCell", // the first real cell build() waits for (aftergridrender fires too early)
+  infinite: "InfiniteVirtualScrollContainer", // the grid's own scroller, marked data-scroller
 };
 
 /* Grids whose edit test result is in results.js. DataTables shows the card
  * with its paid-tier result and no grid. */
-const EDIT_TESTED = ["tabulator", "aggrid", "glide", "revogrid", "datatables"];
+const EDIT_TESTED = ["tabulator", "aggrid", "glide", "revogrid", "datatables", "infinite"];
 
 /* The page shows two dataset cards, 1,000 and 500,000 rows. `?cards=all`
  * puts all four on, which the measurement scripts use. The plain table's
